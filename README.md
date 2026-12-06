@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Amr Muhammad 👋</h1>
-<h3 align="center">Flutter Developer · 25+ mobile apps built · 9 live on Google Play</h3>
+<h3 align="center">Flutter Developer · 25+ mobile apps built · 9 live on Google Play & 7 on the App Store</h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=02569B&center=true&vCenter=true&width=560&lines=Flutter+%26+Dart+Developer;25%2B+apps+shipped+for+real+clients;Clean+Architecture+%7C+Bloc%2FCubit;Payments%2C+Maps%2C+Firebase%2C+ML+Kit" alt="Typing SVG" />
@@ -7,7 +7,8 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Apps%20built-25%2B-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
-  <img src="https://img.shields.io/badge/Live%20on%20Google%20Play-9-34A853?style=for-the-badge&logo=googleplay&logoColor=white" />
+  <img src="https://img.shields.io/badge/Google%20Play-9%20apps-34A853?style=for-the-badge&logo=googleplay&logoColor=white" />
+  <img src="https://img.shields.io/badge/App%20Store-7%20apps-0D96F6?style=for-the-badge&logo=appstore&logoColor=white" />
   <img src="https://komarev.com/ghpvc/?username=amr-muhammad-anwar&color=02569B&style=for-the-badge&label=Profile+views" />
 </p>
 
@@ -16,7 +17,7 @@
 ### 🚀 About me
 
 - 📱 Flutter developer on a **mobile development team**, shipping production apps for **Android & iOS**
-- 🏆 **25+ apps** delivered across transport, HR, healthcare, insurance, marketplaces and government services
+- 🏆 **25+ apps** delivered (9 on Google Play, 7 on the App Store, incl. **ABELA with 100K+ downloads**) across transport, HR, healthcare, insurance, marketplaces and government services
 - 🧱 Clean architecture with **Bloc / Cubit**, plus Provider and GetX on older projects
 - 🔌 Strong on **API integration**: Dio + Retrofit, JWT auth, payment gateways, maps and real-time location
 - 🎓 B.Sc. in **Computer Science**, Faculty of Computer & Information Sciences, **Ain Shams University** (2018)
@@ -55,19 +56,25 @@
 
 ---
 
-### 📲 Live on Google Play
+### 📲 Live in the stores
 
-| App | What it does |
-|---|---|
-| [**RepTrust**](https://play.google.com/store/apps/details?id=com.RepTrust) | Vendor credentialing: sign in, upload credentials and show your digital RepTrust Pass. Stripe & Google Pay |
-| [**RepTrust Organization**](https://play.google.com/store/apps/details?id=com.OrganizationReptrust) | Companion app for organizations managing their reps on RepTrust |
-| [**RepTrust Facility**](https://play.google.com/store/apps/details?id=com.reptrustfacilityApp) | Facility-side app for checking in and verifying vendor reps |
-| [**iCare**](https://play.google.com/store/apps/details?id=com.icareApplication) | Healthcare app from the RepTrust family (⭐ 4.4 on Google Play) |
-| [**ShiftLync**](https://play.google.com/store/apps/details?id=com.shiftlyncApp) | Pharmacy shift marketplace connecting pharmacists with pharmacies. Clean architecture + Cubit |
-| [**TransIT HR**](https://play.google.com/store/apps/details?id=com.transit.hrApp) | HR app with location-based attendance, requests and Excel reports |
-| [**WUF12 Transport**](https://play.google.com/store/apps/details?id=com.wufapp) | Transport booking app |
-| [**Sole Fine Works**](https://play.google.com/store/apps/details?id=com.soleApplication) | Clean architecture (Bloc, get_it, go_router, dartz) with charts and Firebase |
-| [**ABELA**](https://play.google.com/store/apps/details?id=com.ernst.app) | Client app with OTP verification, QR codes and paginated feeds |
+<table>
+<tr>
+<td align="center" width="33%" valign="top"><img src="https://play-lh.googleusercontent.com/jkmaQLGCBbcse4otCJ8ZLfPezu8yrlQxJUaQffB_uKkNI4iv1Ztrt_2Q94JC53BEq5BXxV9fvbhQh_htFgpQXw=w96" width="64" height="64" /><br><b>RepTrust</b><br><sub>Hospital vendor credentialing: upload credentials, digital RepTrust Pass, Stripe & Google Pay</sub><br><a href="https://play.google.com/store/apps/details?id=com.RepTrust"><img src="https://img.shields.io/badge/Google_Play-34A853?style=flat-square&logo=googleplay&logoColor=white" /></a> <a href="https://apps.apple.com/app/id6470322588"><img src="https://img.shields.io/badge/App_Store-0D96F6?style=flat-square&logo=appstore&logoColor=white" /></a></td>
+<td align="center" width="33%" valign="top"><img src="https://play-lh.googleusercontent.com/4GWyEfJDqX4CLgzo-fqG_vH1LJpY-4uXM56zZPrjCXRNND6-ES8nSF-Lcna-iQkBYrIyNhZUAX6dvhgnMjCt6A=w96" width="64" height="64" /><br><b>RepTrust Organization</b><br><sub>For pharma & medical companies to manage reps, track access requests and activity</sub><br><a href="https://play.google.com/store/apps/details?id=com.OrganizationReptrust"><img src="https://img.shields.io/badge/Google_Play-34A853?style=flat-square&logo=googleplay&logoColor=white" /></a> <a href="https://apps.apple.com/app/id6766231637"><img src="https://img.shields.io/badge/App_Store-0D96F6?style=flat-square&logo=appstore&logoColor=white" /></a></td>
+<td align="center" width="33%" valign="top"><img src="https://play-lh.googleusercontent.com/C2sgYUyIQUliQjdiTNhES2lJ27wpbMsR4JAHmBn3zZTCSHiBE2DI1IFhKbITOjxn0-rgzqtMaonDuReXJlUv=w96" width="64" height="64" /><br><b>RepTrust Facility</b><br><sub>Vendor management on the go for hospitals and facility admins</sub><br><a href="https://play.google.com/store/apps/details?id=com.reptrustfacilityApp"><img src="https://img.shields.io/badge/Google_Play-34A853?style=flat-square&logo=googleplay&logoColor=white" /></a> <a href="https://apps.apple.com/app/id6736663198"><img src="https://img.shields.io/badge/App_Store-0D96F6?style=flat-square&logo=appstore&logoColor=white" /></a></td>
+</tr>
+<tr>
+<td align="center" width="33%" valign="top"><img src="https://play-lh.googleusercontent.com/QicC6UTM1g7X25zouDTA8VlSoEfz49XPjfxseug8Jt_-z7SAWQQ5OoM-rVh4qa94BYJO8myhq63Zux81Zdr4jg=w96" width="64" height="64" /><br><b>iCare</b><br><sub>Patient app for I-Care ophthalmology center, Alexandria. ⭐ 4.4</sub><br><a href="https://play.google.com/store/apps/details?id=com.icareApplication"><img src="https://img.shields.io/badge/Google_Play-34A853?style=flat-square&logo=googleplay&logoColor=white" /></a> <a href="https://apps.apple.com/app/id6474906063"><img src="https://img.shields.io/badge/App_Store-0D96F6?style=flat-square&logo=appstore&logoColor=white" /></a></td>
+<td align="center" width="33%" valign="top"><img src="https://play-lh.googleusercontent.com/p38ukpJpBq6an1OX3OJv8LcY6EsirhWOVCax8AuxTV_pCJ_JXv6Rud3Vdum04bkDH64OGh1swvRB7XnJhwDM1A=w96" width="64" height="64" /><br><b>ShiftLync</b><br><sub>Pharmacy relief-shift marketplace connecting pharmacists and pharmacies</sub><br><a href="https://play.google.com/store/apps/details?id=com.shiftlyncApp"><img src="https://img.shields.io/badge/Google_Play-34A853?style=flat-square&logo=googleplay&logoColor=white" /></a></td>
+<td align="center" width="33%" valign="top"><img src="https://play-lh.googleusercontent.com/AXpvDNjTK3KcBSLJKW-dBKI5rglsLq3ZG7YUt06ebmXDzWf0gpnVdZJT_XpS8DQOQsaIt0G7NdCbRR9794Wp=w96" width="64" height="64" /><br><b>ABELA</b><br><sub>Egypt's sleeper-train booking app: reserve berths, schedules & prices. 100K+ downloads</sub><br><a href="https://play.google.com/store/apps/details?id=com.ernst.app"><img src="https://img.shields.io/badge/Google_Play-34A853?style=flat-square&logo=googleplay&logoColor=white" /></a> <a href="https://apps.apple.com/app/id1614623836"><img src="https://img.shields.io/badge/App_Store-0D96F6?style=flat-square&logo=appstore&logoColor=white" /></a></td>
+</tr>
+<tr>
+<td align="center" width="33%" valign="top"><img src="https://play-lh.googleusercontent.com/tI6RoZo-MoHcjcV85prPBndRYyUpYA_kqzWHRfMk-qeZ_dtYL-gZlZfeWFiIws45wyWDcytP9GV9cbtzQrjg8CY=w96" width="64" height="64" /><br><b>TransIT HR</b><br><sub>HR app for Transport IT: location-based attendance, requests, Excel reports</sub><br><a href="https://play.google.com/store/apps/details?id=com.transit.hrApp"><img src="https://img.shields.io/badge/Google_Play-34A853?style=flat-square&logo=googleplay&logoColor=white" /></a> <a href="https://apps.apple.com/app/id1661617424"><img src="https://img.shields.io/badge/App_Store-0D96F6?style=flat-square&logo=appstore&logoColor=white" /></a></td>
+<td align="center" width="33%" valign="top"><img src="https://play-lh.googleusercontent.com/1p7gGIfH2z2MvH_vrA1YCuG3hpM0FPmnn744ZtCikUm0Oe5u7ThkGATG-HnmOv0sOtEg8AotoVO3_xgOH_Ff=w96" width="64" height="64" /><br><b>WUF12</b><br><sub>World Urban Forum 12 (Cairo) transport: bus schedules, stops & live location</sub><br><a href="https://play.google.com/store/apps/details?id=com.wufapp"><img src="https://img.shields.io/badge/Google_Play-34A853?style=flat-square&logo=googleplay&logoColor=white" /></a></td>
+<td align="center" width="33%" valign="top"><img src="https://play-lh.googleusercontent.com/OEhvU-_6XNorcjLkjJRDGCqkVjaKvRlMC8_UTysZB5AAiQTruM2mZS-XcxyZHhES-Rb2Z_WjS2SmLKx9GRezCA=w96" width="64" height="64" /><br><b>Sole Fine Works</b><br><sub>Work-management app for a contracting firm in Egypt & UAE. Clean architecture + Bloc</sub><br><a href="https://play.google.com/store/apps/details?id=com.soleApplication"><img src="https://img.shields.io/badge/Google_Play-34A853?style=flat-square&logo=googleplay&logoColor=white" /></a> <a href="https://apps.apple.com/app/id6757861676"><img src="https://img.shields.io/badge/App_Store-0D96F6?style=flat-square&logo=appstore&logoColor=white" /></a></td>
+</tr>
+</table>
 
 ### 🧩 More apps I've built
 
@@ -75,7 +82,7 @@
 |---|---|
 | **Unified Card** | One card for all Egyptian public transport: maps, trip planning, Arabic/English (RTL), dark mode |
 | **TargetSystem** | Task management app for an engineering consultancy (Bloc, iOS + Android) |
-| **Pillar** | Taxi app with **on-device face detection** (ML Kit + TFLite), Firebase Auth, Google Sign-In |
+| **Pillar** | HR app with **face-recognition attendance** (ML Kit + TFLite on-device), Firebase Auth, push notifications |
 | **Capital Taxi** (Rider + Driver) | Ride-hailing pair with **background location tracking** and push notifications |
 | **ACIG** | Insurance app with Amazon PayFort payments, biometric login and Hijri calendar |
 | **Ministry App** | Government services app with Syncfusion charts |
