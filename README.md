@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Amr Muhammad 👋</h1>
-<h3 align="center">Flutter Developer · 25+ mobile apps built · 12 live on Google Play & 7 on the App Store</h3>
+<h3 align="center">Flutter Developer · 25+ mobile apps built · 12 live on Google Play & 8 on the App Store</h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=02569B&center=true&vCenter=true&width=560&lines=Flutter+%26+Dart+Developer;25%2B+apps+shipped+for+real+clients;Clean+Architecture+%7C+Bloc%2FCubit;PayTabs%2C+Fawry%2C+NBE%2C+Stripe+payments;Maps%2C+Firebase%2C+ML+Kit" alt="Typing SVG" />
@@ -8,7 +8,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Apps%20built-25%2B-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
   <img src="https://img.shields.io/badge/Google%20Play-12%20apps-34A853?style=for-the-badge&logo=googleplay&logoColor=white" />
-  <img src="https://img.shields.io/badge/App%20Store-7%20apps-0D96F6?style=for-the-badge&logo=appstore&logoColor=white" />
+  <img src="https://img.shields.io/badge/App%20Store-8%20apps-0D96F6?style=for-the-badge&logo=appstore&logoColor=white" />
   <img src="https://komarev.com/ghpvc/?username=amr-muhammad-anwar&color=02569B&style=for-the-badge&label=Profile+views" />
 </p>
 
@@ -17,7 +17,7 @@
 ### 🚀 About me
 
 - 📱 Flutter developer on a **mobile development team**, shipping production apps for **Android & iOS**
-- 🏆 **25+ apps** delivered (12 on Google Play, 7 on the App Store, incl. **ABELA with 100K+ downloads**) across transport, HR, healthcare, insurance, marketplaces and government services
+- 🏆 **25+ apps** delivered (12 on Google Play, 8 on the App Store, incl. **ABELA with 100K+ downloads**) across transport, HR, healthcare, insurance, marketplaces and government services
 - 🧱 Clean architecture with **Bloc / Cubit**, plus Provider and GetX on older projects
 - 🔌 Strong on **API integration**: Dio + Retrofit, JWT auth, payment gateways (**PayTabs, Fawry, NBE, Stripe, PayFort, Apple/Google Pay**), maps and real-time location
 - 🎓 B.Sc. in **Computer Science**, Faculty of Computer & Information Sciences, **Ain Shams University** (2018)
@@ -80,7 +80,7 @@
 <tr>
 <td align="center" width="33%" valign="top"><img src="https://play-lh.googleusercontent.com/lTGL7FZJf0wzY70XqSPi7pVAUzooKMUzvkqWFrTymnT1D5rwupXviGQstGvBVu40xJIueQloUnzT5ObyGoyKHA=w96" width="64" height="64" /><br><b>Capital Taxi</b><br><sub>Official taxi app of the New Administrative Capital: live tracking, background location. 10K+ downloads</sub><br><a href="https://play.google.com/store/apps/details?id=com.capitalTaxiApp"><img src="https://img.shields.io/badge/Google_Play-34A853?style=flat-square&logo=googleplay&logoColor=white" /></a></td>
 <td align="center" width="33%" valign="top"><img src="https://play-lh.googleusercontent.com/jwo85PiDJGQ1QzRVp2dCG_eEUAfSubpU5TnzZmxgxZbREeBNtoexu9F4Pq9RQhBC1CB_IK2Zgoc67cUqW6VhOQ=w96" width="64" height="64" /><br><b>LTRA Services</b><br><sub>Official app of Egypt's Land Transport Regulatory Authority, built on a <b>dynamic form builder</b></sub><br><a href="https://play.google.com/store/apps/details?id=com.transIt.ltra_services"><img src="https://img.shields.io/badge/Google_Play-34A853?style=flat-square&logo=googleplay&logoColor=white" /></a></td>
-<td align="center" width="33%" valign="top"><img src="https://play-lh.googleusercontent.com/Xe_js74ngHWx4EjJnSuV-Q6BGuKsZCDcPaakWlF5es1HIGginjdJ5rcaH2p_Ot20mYlLR_FfQCN5V35_1cChUIA=w96" width="64" height="64" /><br><b>Neomrs</b><br><sub>Social networking platform with interest circles, marketplace and live events (feature work & fixes)</sub><br><a href="https://play.google.com/store/apps/details?id=app.neomars.com"><img src="https://img.shields.io/badge/Google_Play-34A853?style=flat-square&logo=googleplay&logoColor=white" /></a></td>
+<td align="center" width="33%" valign="top"><img src="https://play-lh.googleusercontent.com/Xe_js74ngHWx4EjJnSuV-Q6BGuKsZCDcPaakWlF5es1HIGginjdJ5rcaH2p_Ot20mYlLR_FfQCN5V35_1cChUIA=w96" width="64" height="64" /><br><b>Neomrs</b><br><sub>Social networking platform with interest circles, marketplace and live events (feature work & fixes)</sub><br><a href="https://play.google.com/store/apps/details?id=app.neomars.com"><img src="https://img.shields.io/badge/Google_Play-34A853?style=flat-square&logo=googleplay&logoColor=white" /></a> <a href="https://apps.apple.com/app/id6478036232"><img src="https://img.shields.io/badge/App_Store-0D96F6?style=flat-square&logo=appstore&logoColor=white" /></a></td>
 </tr>
 </table>
 
