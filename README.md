@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Amr Muhammad 👋</h1>
-<h3 align="center">Flutter Developer · 25+ mobile apps built · 12 live on Google Play & 11 on the App Store</h3>
+<h3 align="center">Flutter Developer · 25+ mobile apps built · 12 live on Google Play & 12 on the App Store</h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=02569B&center=true&vCenter=true&width=560&lines=Flutter+%26+Dart+Developer;25%2B+apps+shipped+for+real+clients;Clean+Architecture+%7C+Bloc%2FCubit;PayTabs%2C+Fawry%2C+NBE%2C+Stripe+payments;Maps%2C+Firebase%2C+ML+Kit" alt="Typing SVG" />
@@ -8,7 +8,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Apps%20built-25%2B-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
   <img src="https://img.shields.io/badge/Google%20Play-12%20apps-34A853?style=for-the-badge&logo=googleplay&logoColor=white" />
-  <img src="https://img.shields.io/badge/App%20Store-11%20apps-0D96F6?style=for-the-badge&logo=appstore&logoColor=white" />
+  <img src="https://img.shields.io/badge/App%20Store-12%20apps-0D96F6?style=for-the-badge&logo=appstore&logoColor=white" />
   <img src="https://komarev.com/ghpvc/?username=amr-muhammad-anwar&color=02569B&style=for-the-badge&label=Profile+views" />
 </p>
 
@@ -17,7 +17,7 @@
 ### 🚀 About me
 
 - 📱 Flutter developer on a **mobile development team**, shipping production apps for **Android & iOS**
-- 🏆 **25+ apps** delivered (12 on Google Play, 11 on the App Store, incl. **ABELA with 100K+ downloads**) across transport, HR, healthcare, insurance, marketplaces and government services
+- 🏆 **25+ apps** delivered (12 on Google Play, 12 on the App Store, incl. **ABELA with 100K+ downloads**) across transport, HR, healthcare, insurance, marketplaces and government services
 - 🧱 Clean architecture with **Bloc / Cubit**, plus Provider and GetX on older projects
 - 🔌 Strong on **API integration**: Dio + Retrofit, JWT auth, payment gateways (**PayTabs, Fawry, NBE, Stripe, PayFort, Apple/Google Pay**), maps and real-time location
 - 🎓 B.Sc. in **Computer Science**, Faculty of Computer & Information Sciences, **Ain Shams University** (2018)
@@ -82,6 +82,11 @@
 <td align="center" width="33%" valign="top"><img src="https://play-lh.googleusercontent.com/jwo85PiDJGQ1QzRVp2dCG_eEUAfSubpU5TnzZmxgxZbREeBNtoexu9F4Pq9RQhBC1CB_IK2Zgoc67cUqW6VhOQ=w96" width="64" height="64" /><br><b>LTRA Services</b><br><sub>Official app of Egypt's Land Transport Regulatory Authority, built on a <b>dynamic form builder</b></sub><br><a href="https://play.google.com/store/apps/details?id=com.transIt.ltra_services"><img src="https://img.shields.io/badge/Google_Play-34A853?style=flat-square&logo=googleplay&logoColor=white" /></a></td>
 <td align="center" width="33%" valign="top"><img src="https://play-lh.googleusercontent.com/Xe_js74ngHWx4EjJnSuV-Q6BGuKsZCDcPaakWlF5es1HIGginjdJ5rcaH2p_Ot20mYlLR_FfQCN5V35_1cChUIA=w96" width="64" height="64" /><br><b>Neomrs</b><br><sub>Social networking platform with interest circles, marketplace and live events (feature work & fixes)</sub><br><a href="https://play.google.com/store/apps/details?id=app.neomars.com"><img src="https://img.shields.io/badge/Google_Play-34A853?style=flat-square&logo=googleplay&logoColor=white" /></a> <a href="https://apps.apple.com/app/id6478036232"><img src="https://img.shields.io/badge/App_Store-0D96F6?style=flat-square&logo=appstore&logoColor=white" /></a></td>
 </tr>
+<tr>
+<td align="center" width="33%" valign="top"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7f/a8/4c/7fa84c71-da94-4cab-f9ad-266494e79015/Placeholder.mill/200x200Icon.ApSiOS01-75.jpg" width="64" height="64" /><br><b>ACIG | أسيج</b><br><sub>Saudi insurance app: buy motor, medical & travel policies, Apple Pay, PayFort, biometric login. ⭐ 4.3</sub><br><a href="https://apps.apple.com/app/id6471397370"><img src="https://img.shields.io/badge/App_Store-0D96F6?style=flat-square&logo=appstore&logoColor=white" /></a></td>
+<td></td>
+<td></td>
+</tr>
 </table>
 
 ### 🧩 More apps I've built
@@ -92,7 +97,6 @@
 | **TargetSystem** | Task management app for an engineering consultancy (Bloc, iOS + Android) |
 | **Pillar** | HR app with **face-recognition attendance** (ML Kit + TFLite on-device), Firebase Auth, push notifications |
 | **Capital Taxi Driver** | Driver app for Capital Taxi with **background location tracking** and push notifications |
-| **ACIG** | Insurance app with Amazon PayFort payments, biometric login and Hijri calendar |
 | **Ministry App** | Government services app with Syncfusion charts |
 | **Mo3ynat** | Inspection management with offline storage (SQLite / Sembast) |
 | **Doctor** | Medical app with offline Hive storage and Excel export |
