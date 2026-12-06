@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Amr Muhammad 👋</h1>
-<h3 align="center">Flutter Developer · 25+ mobile apps built · 12 live on Google Play & 10 on the App Store</h3>
+<h3 align="center">Flutter Developer · 25+ mobile apps built · 12 live on Google Play & 11 on the App Store</h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=02569B&center=true&vCenter=true&width=560&lines=Flutter+%26+Dart+Developer;25%2B+apps+shipped+for+real+clients;Clean+Architecture+%7C+Bloc%2FCubit;PayTabs%2C+Fawry%2C+NBE%2C+Stripe+payments;Maps%2C+Firebase%2C+ML+Kit" alt="Typing SVG" />
@@ -8,7 +8,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Apps%20built-25%2B-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
   <img src="https://img.shields.io/badge/Google%20Play-12%20apps-34A853?style=for-the-badge&logo=googleplay&logoColor=white" />
-  <img src="https://img.shields.io/badge/App%20Store-10%20apps-0D96F6?style=for-the-badge&logo=appstore&logoColor=white" />
+  <img src="https://img.shields.io/badge/App%20Store-11%20apps-0D96F6?style=for-the-badge&logo=appstore&logoColor=white" />
   <img src="https://komarev.com/ghpvc/?username=amr-muhammad-anwar&color=02569B&style=for-the-badge&label=Profile+views" />
 </p>
 
@@ -17,7 +17,7 @@
 ### 🚀 About me
 
 - 📱 Flutter developer on a **mobile development team**, shipping production apps for **Android & iOS**
-- 🏆 **25+ apps** delivered (12 on Google Play, 10 on the App Store, incl. **ABELA with 100K+ downloads**) across transport, HR, healthcare, insurance, marketplaces and government services
+- 🏆 **25+ apps** delivered (12 on Google Play, 11 on the App Store, incl. **ABELA with 100K+ downloads**) across transport, HR, healthcare, insurance, marketplaces and government services
 - 🧱 Clean architecture with **Bloc / Cubit**, plus Provider and GetX on older projects
 - 🔌 Strong on **API integration**: Dio + Retrofit, JWT auth, payment gateways (**PayTabs, Fawry, NBE, Stripe, PayFort, Apple/Google Pay**), maps and real-time location
 - 🎓 B.Sc. in **Computer Science**, Faculty of Computer & Information Sciences, **Ain Shams University** (2018)
@@ -74,7 +74,7 @@
 </tr>
 <tr>
 <td align="center" width="33%" valign="top"><img src="https://play-lh.googleusercontent.com/tI6RoZo-MoHcjcV85prPBndRYyUpYA_kqzWHRfMk-qeZ_dtYL-gZlZfeWFiIws45wyWDcytP9GV9cbtzQrjg8CY=w96" width="64" height="64" /><br><b>TransIT HR</b><br><sub>HR app for Transport IT: location-based attendance, requests, Excel reports</sub><br><a href="https://play.google.com/store/apps/details?id=com.transit.hrApp"><img src="https://img.shields.io/badge/Google_Play-34A853?style=flat-square&logo=googleplay&logoColor=white" /></a> <a href="https://apps.apple.com/app/id1661617424"><img src="https://img.shields.io/badge/App_Store-0D96F6?style=flat-square&logo=appstore&logoColor=white" /></a></td>
-<td align="center" width="33%" valign="top"><img src="https://play-lh.googleusercontent.com/1p7gGIfH2z2MvH_vrA1YCuG3hpM0FPmnn744ZtCikUm0Oe5u7ThkGATG-HnmOv0sOtEg8AotoVO3_xgOH_Ff=w96" width="64" height="64" /><br><b>WUF12</b><br><sub>World Urban Forum 12 (Cairo) transport: bus schedules, stops & live location</sub><br><a href="https://play.google.com/store/apps/details?id=com.wufapp"><img src="https://img.shields.io/badge/Google_Play-34A853?style=flat-square&logo=googleplay&logoColor=white" /></a></td>
+<td align="center" width="33%" valign="top"><img src="https://play-lh.googleusercontent.com/1p7gGIfH2z2MvH_vrA1YCuG3hpM0FPmnn744ZtCikUm0Oe5u7ThkGATG-HnmOv0sOtEg8AotoVO3_xgOH_Ff=w96" width="64" height="64" /><br><b>WUF12</b><br><sub>World Urban Forum 12 (Cairo) transport: bus schedules, stops & live location</sub><br><a href="https://play.google.com/store/apps/details?id=com.wufapp"><img src="https://img.shields.io/badge/Google_Play-34A853?style=flat-square&logo=googleplay&logoColor=white" /></a> <a href="https://apps.apple.com/app/id6737447998"><img src="https://img.shields.io/badge/App_Store-0D96F6?style=flat-square&logo=appstore&logoColor=white" /></a></td>
 <td align="center" width="33%" valign="top"><img src="https://play-lh.googleusercontent.com/OEhvU-_6XNorcjLkjJRDGCqkVjaKvRlMC8_UTysZB5AAiQTruM2mZS-XcxyZHhES-Rb2Z_WjS2SmLKx9GRezCA=w96" width="64" height="64" /><br><b>Sole Fine Works</b><br><sub>Work-management app for a contracting firm in Egypt & UAE. Clean architecture + Bloc</sub><br><a href="https://play.google.com/store/apps/details?id=com.soleApplication"><img src="https://img.shields.io/badge/Google_Play-34A853?style=flat-square&logo=googleplay&logoColor=white" /></a> <a href="https://apps.apple.com/app/id6757861676"><img src="https://img.shields.io/badge/App_Store-0D96F6?style=flat-square&logo=appstore&logoColor=white" /></a></td>
 </tr>
 <tr>
